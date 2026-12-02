@@ -1,5 +1,6 @@
 # THE OPEN ONE — Restaurant Website
 
+![THE OPEN ONE Homepage](screenshots/homepage.png)
 A modern, responsive restaurant website designed and developed for **THE OPEN ONE**, a restaurant based in Patna, Bihar.
 
 ## 🌐 Live Website
@@ -52,10 +53,6 @@ The live production website is deployed on **Vercel**.
 https://theopenone.vercel.app/
 
 ## 📸 Website Preview
-
-### 🏠 Homepage
-
-![THE OPEN ONE Homepage](screenshots/homepage.png)
 
 ### 🍕 Food Menu
 
