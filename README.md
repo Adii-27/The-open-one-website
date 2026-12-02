@@ -68,9 +68,21 @@ https://theopenone.vercel.app/
 
 ## 👨‍💻 Developer
 
-**Aditya Kumar**
+Aditya Kumar
 
-GitHub: [@Adii-27](https://github.com/Adii-27)
+GitHub: https://github.com/Adii-27
+
+LinkedIn: https://www.linkedin.com/in/adityakumar027
+
+
+## 📄 License
+
+This project is intended for educational and community purposes.
+
+### ⭐ If you like this project, consider giving it a Star!
+
+It helps support the project and encourages future improvements.
+
 
 ---
 
